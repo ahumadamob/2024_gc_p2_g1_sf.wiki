@@ -1,8 +1,7 @@
-![image](https://github.com/ahumadamob/2024_gc_p2_g1_sf/assets/119452050/9e663b2e-c920-4b57-8481-7e2561401695)
+# Diagramas de entidades
 
+![mesa](https://github.com/ahumadamob/2024_gc_p2_g1_sf/assets/119452050/9e663b2e-c920-4b57-8481-7e2561401695)
 ![medios de pago](https://github.com/ahumadamob/2024_gc_p2_g1_sf/assets/126691376/abec7c38-1f8d-48c4-9f85-485e75b06784)
-
 ![diagrama factura](https://github.com/ahumadamob/2024_gc_p2_g1_sf/assets/101673571/b746d059-f5b3-4441-a76f-d2a701cf0794)
-
-![diagrama pedidos](https://github.com/ahumadamob/2024_gc_p2_g1_sf/assets/145868365/e073df21-c3b7-4ca7-9520-9375c15eeadf)
+![diagrama pedidos](https://github.com/ahumadamob/2024_gc_p2_g1_sf/assets/145868365/739e7a7f-ec55-4a0d-9a5b-d2eaede456cb)
 
