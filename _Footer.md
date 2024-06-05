@@ -5,4 +5,5 @@
 ![diagrama factura](https://github.com/ahumadamob/2024_gc_p2_g1_sf/assets/101673571/b746d059-f5b3-4441-a76f-d2a701cf0794)
 ![diagrama pedidos](https://github.com/ahumadamob/2024_gc_p2_g1_sf/assets/145868365/739e7a7f-ec55-4a0d-9a5b-d2eaede456cb)
 ![producto](https://github.com/ahumadamob/2024_gc_p2_g1_sf/assets/129013106/e1844374-e8ac-4524-bbeb-2bfc68d312f1)
+![empleado](https://github.com/ahumadamob/2024_gc_p2_g1_sf/assets/61169145/9d1f32b7-f435-460f-9be7-880c87323bde)
 
