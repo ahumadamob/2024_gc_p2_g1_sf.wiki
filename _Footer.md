@@ -5,3 +5,5 @@
 # Prueba rama mesa
 
 ![diagrama factura](https://github.com/ahumadamob/2024_gc_p2_g1_sf/assets/101673571/b746d059-f5b3-4441-a76f-d2a701cf0794)
+![diagrama pedidos](https://github.com/ahumadamob/2024_gc_p2_g1_sf/assets/145868365/e073df21-c3b7-4ca7-9520-9375c15eeadf)
+
