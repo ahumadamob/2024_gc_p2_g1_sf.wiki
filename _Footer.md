@@ -1,7 +1,7 @@
-![mesa](https://github.com/ahumadamob/2024_gc_p2_g1_sf/assets/119452050/9e663b2e-c920-4b57-8481-7e2561401695)
+![image](https://github.com/ahumadamob/2024_gc_p2_g1_sf/assets/119452050/9e663b2e-c920-4b57-8481-7e2561401695)
 
 ![medios de pago](https://github.com/ahumadamob/2024_gc_p2_g1_sf/assets/126691376/abec7c38-1f8d-48c4-9f85-485e75b06784)
 
-![entidades](https://github.com/ahumadamob/2024_gc_p2_g1_sf/assets/61169145/a9ad9771-d5ee-43b4-848a-45d87b48c656)
-
 # Prueba rama mesa
+
+![diagrama factura](https://github.com/ahumadamob/2024_gc_p2_g1_sf/assets/101673571/b746d059-f5b3-4441-a76f-d2a701cf0794)
